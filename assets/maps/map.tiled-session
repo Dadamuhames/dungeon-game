@@ -1,0 +1,44 @@
+{
+    "Map/SizeTest": {
+        "height": 4300,
+        "width": 2
+    },
+    "activeFile": "",
+    "expandedProjectPaths": [
+    ],
+    "file.lastUsedOpenFilter": "All Files (*)",
+    "fileStates": {
+        "/Users/mark/Documents/Mark/personal/petprojects/dungeon/assets/levels/levelOne.tmx": {
+            "scale": 2.05,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 235.1219512195122,
+                "y": 168.0487804878049
+            }
+        },
+        "space.tsx": {
+            "scaleInDock": 1.6293,
+            "scaleInEditor": 3.12
+        }
+    },
+    "last.exportedFilePath": "/Users/mark/Documents/Mark/personal/petprojects/dungeon/assets/levels",
+    "last.externalTilesetPath": "/Users/mark/Documents/Mark/personal/petprojects/dungeon/assets/maps",
+    "last.imagePath": "/Users/mark/Documents/Mark/personal/petprojects/dungeon/assets/maps/tiles",
+    "map.lastUsedExportFilter": "All Files (*)",
+    "map.tileHeight": 16,
+    "map.tileWidth": 16,
+    "openFiles": [
+    ],
+    "project": "map.tiled-project",
+    "property.type": "bool",
+    "recentFiles": [
+        "/Users/mark/Documents/Mark/personal/petprojects/dungeon/assets/levels/levelOne.tmx",
+        "space.tsx"
+    ],
+    "tileset.lastUsedFilter": "Tiled tileset files (*.tsx *.xml)",
+    "tileset.lastUsedFormat": "tsx",
+    "tileset.tileSize": {
+        "height": 16,
+        "width": 16
+    }
+}
